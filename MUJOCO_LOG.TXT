@@ -1,0 +1,6 @@
+Sun May 10 13:02:50 2026
+ERROR: could not initialize GLFW
+
+Sun May 10 13:07:09 2026
+ERROR: could not initialize GLFW
+
